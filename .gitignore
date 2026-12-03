@@ -1,0 +1,20 @@
+# Keep credentials and local data out of the showcase.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+storage_state.json
+cookies*.json
+*.log
+__pycache__/
+.venv/
+node_modules/
+
+# Keep local Cursor configuration and unpublished recordings out of Git.
+/.cursor/
+/docs/demo/
