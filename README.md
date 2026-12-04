@@ -1,38 +1,35 @@
 # Python Backend & Automation
 
-I build Python backends, data-processing tools and integrations that automate repetitive workflows. Open to small, clearly scoped freelance projects and junior backend opportunities.
+I build Python backends, data pipelines, and integrations for repetitive work. I’m open to small freelance projects and junior backend roles.
 
-## What I can help with
+[Cursor TTS demo](#cursor-tts) · [More projects](#more-projects) · [Technical notes](docs/projects.md) · [Contact](#contact)
 
-- **Backend & APIs:** REST services, API clients, JSON processing and SQLite-backed tools.
-- **Data automation:** collection, filtering, text processing and repeatable command-line workflows.
-- **Integrations:** browser and CLI automation, external services and AI-assisted workflows.
-- **Reliability:** task queues, state tracking, error handling, cancellation and regression tests.
+## Cursor TTS
 
-These projects are personal tools. The same patterns — ingestion, queues, cancellation, structured APIs and text pipelines — transfer to scoped client automation and backend work.
+A Windows text-to-speech utility for coding-agent responses and selected text. A Python daemon handles the playback queue, text preparation, and speech-engine selection. The PyQt panel exposes playback controls.
 
-## Selected projects
+![Cursor TTS panel during playback, with the timer and progress bar changing](docs/media/cursor-tts-demo.gif)
 
-| Project | Engineering focus | Stack | Resources |
-| --- | --- | --- | --- |
-| **Portfolio News** | Data ingestion, relational storage, filtering and REST API | Python, FastAPI, SQLite, React | [Project overview](docs/projects.md#portfolio-news) |
-| **Agent Bridge** | Task routing, background execution, cancellation and result delivery | Python, React, Chrome extension, CLI | [Project overview](docs/projects.md#agent-bridge) |
-| **Cursor TTS** | Client/daemon architecture, playback queue and text processing | Python, PyQt, AutoHotkey | [Repository](https://github.com/Random2079/Cursor-TTS) · [Overview & demo](docs/projects.md#cursor-tts) |
-| **SubRipper** | Subtitle extraction and timestamped text processing | Python, PySide6, yt-dlp | [Project overview](docs/projects.md#subripper) |
+*Silent preview of the playback controls.* [Original MP4 with sound (24 seconds)](https://github.com/Random2079/Cursor-TTS/blob/main/docs/demo_151324.mp4)
 
-**Start with [Cursor TTS](https://github.com/Random2079/Cursor-TTS)** for publicly available source code, setup instructions and a [24-second demo](https://github.com/Random2079/Cursor-TTS/blob/main/docs/demo_151324.mp4).
+[Source and setup](https://github.com/Random2079/Cursor-TTS#readme) · [Architecture and tests](docs/projects.md#cursor-tts)
 
-**Also see** the [Portfolio News API summary and synthetic sample](docs/projects.md#portfolio-news) for a FastAPI + SQLite backend overview.
+## More projects
 
-The other projects have private source repositories. Their public overviews describe the architecture and implementation; source repositories require separate access. These are personal projects, not commercial client work. Some remain under development.
+### Portfolio News
 
-## Working together
+A local news pipeline that collects articles, links them to instruments, and serves filtered records through a FastAPI API backed by SQLite. [API, architecture, and synthetic example](docs/projects.md#portfolio-news)
 
-Send a short description of the task, example input and the expected output. We can define a small deliverable and acceptance criteria before implementation.
+### Agent Bridge
 
-Contact: [GitHub profile](https://github.com/Random2079) or [open an issue](https://github.com/Random2079/Portfolio/issues).
+A Chrome extension and local Python service that route ChatGPT tasks to coding agents. The bridge tracks execution, cancellation, duplicate prevention, and delivery receipts. [Architecture and task lifecycle](docs/projects.md#agent-bridge)
 
-## Repository structure
+### SubRipper
 
-- [Project details and resources](docs/projects.md) — architecture, implementation details and limitations.
-- Current project development takes place in separate repositories.
+A PySide6 tool that turns available video subtitles into searchable text and timestamped transcripts. [Subtitle workflow and architecture](docs/projects.md#subripper)
+
+Detailed notes are available for all four projects. Cursor TTS is the public source repository.
+
+## Contact
+
+For a project, share the input, expected output, and any constraints. [GitHub profile](https://github.com/Random2079) · [Open an issue](https://github.com/Random2079/Portfolio/issues)
