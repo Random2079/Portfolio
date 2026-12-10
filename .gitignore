@@ -15,6 +15,5 @@ __pycache__/
 .venv/
 node_modules/
 
-# Keep local Cursor configuration and unpublished recordings out of Git.
+# Keep local Cursor configuration out of Git.
 /.cursor/
-/docs/demo/

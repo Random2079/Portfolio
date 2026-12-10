@@ -1,35 +1,53 @@
-# Python Backend & Automation
+# AI-Assisted Software Development & Automation
 
-I build Python backends, data pipelines, and integrations for repetitive work. I’m open to small freelance projects and junior backend roles.
+Personal GitHub showcase of **working software products**: Python backends, desktop automation, agent routing and text pipelines.
 
-[Cursor TTS demo](#cursor-tts) · [More projects](#more-projects) · [Technical notes](docs/projects.md) · [Contact](#contact)
+I have been learning programming for about two years. I set product direction, requirements and (when needed) architecture, manage AI coding agents and accept results. Most implementation is delegated to AI. These are personal tools — not commercial client work.
 
-## Cursor TTS
+[Русская версия](README.ru.md)
 
-A Windows text-to-speech utility for coding-agent responses and selected text. A Python daemon handles the playback queue, text preparation, and speech-engine selection. The PyQt panel exposes playback controls.
+## Focus
 
-![Cursor TTS panel during playback, with the timer and progress bar changing](docs/media/cursor-tts-demo.gif)
+- Working products you can describe, run locally and demonstrate  
+- Automation of repetitive workflows (collection, queues, delivery, text processing)  
+- Architecture with clear component boundaries  
+- Supervising AI agents: briefing, routing, cancellation, acceptance and defect finding  
 
-*Silent preview of the playback controls.* [Original MP4 with sound (24 seconds)](https://github.com/Random2079/Cursor-TTS/blob/main/docs/demo_151324.mp4)
+## Selected projects
 
-[Source and setup](https://github.com/Random2079/Cursor-TTS#readme) · [Architecture and tests](docs/projects.md#cursor-tts)
-
-## More projects
+| Project | What it is | Stack | Case study |
+| --- | --- | --- | --- |
+| **Portfolio News** | Local financial morning terminal: positions, calendar, trades, news ingestion, REST API, React UI | Python, FastAPI, SQLite, React | [EN](projects/portfolio-news.md) · [RU](projects/portfolio-news.ru.md) |
+| **Agent Bridge** | Multi-executor bridge: browser chat ↔ coding agents (CLI/ACP, Codex, IDE) with queue, cancel and return delivery | Python, React, Chrome extension, CLI | [EN](projects/agent-bridge.md) · [RU](projects/agent-bridge.ru.md) |
+| **Cursor TTS** | Windows text-to-speech client/daemon with playback queue and optional Cursor hook | Python, PyQt, AutoHotkey | [EN](projects/cursor-tts.md) · [RU](projects/cursor-tts.ru.md) |
+| **SubRipper** | Subtitle extraction, Tide UI with video wallpaper, music library and mini-player | Python, PySide6, yt-dlp | [EN](projects/subripper.md) · [RU](projects/subripper.ru.md) |
 
 ### Portfolio News
 
-A local news pipeline that collects articles, links them to instruments, and serves filtered records through a FastAPI API backed by SQLite. [API, architecture, and synthetic example](docs/projects.md#portfolio-news)
+[![Portfolio overview and AI analysis](demos/portfolio-news-overview-ai.gif)](demos/Portfolio_News_Demo.mp4)
 
-### Agent Bridge
+[![Background news collection and result](demos/portfolio-news-collection.gif)](demos/Portfolio_News_Demo.mp4)
 
-A Chrome extension and local Python service that route ChatGPT tasks to coding agents. The bridge tracks execution, cancellation, duplicate prevention, and delivery receipts. [Architecture and task lifecycle](docs/projects.md#agent-bridge)
+Full video: [Portfolio_News_Demo.mp4](demos/Portfolio_News_Demo.mp4)
 
-### SubRipper
+### Cursor TTS
 
-A PySide6 tool that turns available video subtitles into searchable text and timestamped transcripts. [Subtitle workflow and architecture](docs/projects.md#subripper)
+[![Cursor TTS demo](demos/cursor-tts-demo.gif)](https://github.com/Random2079/Cursor-TTS/blob/main/docs/demo_151324.mp4)
 
-Detailed notes are available for all four projects. Cursor TTS is the public source repository.
+Public source: [Cursor-TTS](https://github.com/Random2079/Cursor-TTS) · full video: [demo_151324.mp4](https://github.com/Random2079/Cursor-TTS/blob/main/docs/demo_151324.mp4) (~24 s)
 
-## Contact
+Other development repositories are private. Case studies describe architecture and behaviour; repository links are for readers with access.
 
-For a project, share the input, expected output, and any constraints. [GitHub profile](https://github.com/Random2079) · [Open an issue](https://github.com/Random2079/Portfolio/issues)
+## Working together
+
+For a small scoped task, send: goal, example input, expected output and acceptance checks.
+
+Contact: [GitHub profile](https://github.com/Random2079) or open an issue on this repository.
+
+## Repository layout
+
+- [projects/](projects/) — bilingual technical case studies  
+- [demos/](demos/) — shared demonstration materials  
+- [README.ru.md](README.ru.md) — Russian home page  
+
+English and Russian pages carry the **same facts**.
