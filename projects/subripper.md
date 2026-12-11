@@ -56,8 +56,10 @@ flowchart LR
 
 ## Demonstration
 
-- Video for this showcase: **not published yet** (does not block the written case)  
-- Index: [demos/](../demos/README.md)
+[![SubRipper preview](../demos/subripper-preview.gif)](../demos/subripper-demo.mp4)
+
+Full video: [subripper-demo.mp4](../demos/subripper-demo.mp4) (~54 s)  
+Index: [demos/](../demos/README.md)
 
 ## Notes
 

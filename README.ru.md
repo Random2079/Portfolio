@@ -18,7 +18,7 @@
 | Проект | Что это | Стек | Кейс |
 | --- | --- | --- | --- |
 | **Portfolio News** | Локальный утренний финансовый терминал: позиции, календарь, сделки, сбор новостей, REST API, React UI | Python, FastAPI, SQLite, React | [EN](projects/portfolio-news.md) · [RU](projects/portfolio-news.ru.md) |
-| **Agent Bridge** | Мост с несколькими исполнителями: чат в браузере ↔ coding-агенты (CLI/ACP, Codex, IDE), очередь, отмена и возврат результата | Python, React, Chrome extension, CLI | [EN](projects/agent-bridge.md) · [RU](projects/agent-bridge.ru.md) |
+| **Agent Bridge** | Мост с несколькими исполнителями: чат в браузере ↔ coding-агенты, параллельные полосы, очереди задач, живая активность и автоматический возврат результата | Python, React, Chrome extension, CLI | [EN](projects/agent-bridge.md) · [RU](projects/agent-bridge.ru.md) |
 | **Cursor TTS** | Озвучка текста на Windows: клиент/демон, очередь воспроизведения, опциональный хук Cursor | Python, PyQt, AutoHotkey | [EN](projects/cursor-tts.md) · [RU](projects/cursor-tts.ru.md) |
 | **SubRipper** | Извлечение субтитров, интерфейс Tide с видеофоном, музыкальной библиотекой и мини-плеером | Python, PySide6, yt-dlp | [EN](projects/subripper.md) · [RU](projects/subripper.ru.md) |
 
@@ -29,6 +29,18 @@
 [![Фоновый сбор новостей и результат](demos/portfolio-news-collection.gif)](demos/Portfolio_News_Demo.mp4)
 
 Полное видео: [Portfolio_News_Demo.mp4](demos/Portfolio_News_Demo.mp4)
+
+### Agent Bridge
+
+[![Превью Agent Bridge](demos/agent-bridge-preview.gif)](demos/agent-bridge-demo.mp4)
+
+Полное видео: [agent-bridge-demo.mp4](demos/agent-bridge-demo.mp4) (~30 с)
+
+### SubRipper
+
+[![Превью SubRipper](demos/subripper-preview.gif)](demos/subripper-demo.mp4)
+
+Полное видео: [subripper-demo.mp4](demos/subripper-demo.mp4) (~54 с)
 
 ### Cursor TTS
 

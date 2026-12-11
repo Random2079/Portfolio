@@ -56,8 +56,10 @@ flowchart LR
 
 ## Демонстрация
 
-- Видео для витрины: **пока не опубликовано** (текстовый кейс от этого не блокируется)  
-- Индекс: [demos/](../demos/README.md)
+[![Превью SubRipper](../demos/subripper-preview.gif)](../demos/subripper-demo.mp4)
+
+Полное видео: [subripper-demo.mp4](../demos/subripper-demo.mp4) (~54 с)  
+Индекс: [demos/](../demos/README.md)
 
 ## Замечания
 

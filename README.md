@@ -18,7 +18,7 @@ I have been learning programming for about two years. I set product direction, r
 | Project | What it is | Stack | Case study |
 | --- | --- | --- | --- |
 | **Portfolio News** | Local financial morning terminal: positions, calendar, trades, news ingestion, REST API, React UI | Python, FastAPI, SQLite, React | [EN](projects/portfolio-news.md) · [RU](projects/portfolio-news.ru.md) |
-| **Agent Bridge** | Multi-executor bridge: browser chat ↔ coding agents (CLI/ACP, Codex, IDE) with queue, cancel and return delivery | Python, React, Chrome extension, CLI | [EN](projects/agent-bridge.md) · [RU](projects/agent-bridge.ru.md) |
+| **Agent Bridge** | Multi-executor bridge: browser chat ↔ coding agents with parallel lanes, task queues, live activity and automatic return delivery | Python, React, Chrome extension, CLI | [EN](projects/agent-bridge.md) · [RU](projects/agent-bridge.ru.md) |
 | **Cursor TTS** | Windows text-to-speech client/daemon with playback queue and optional Cursor hook | Python, PyQt, AutoHotkey | [EN](projects/cursor-tts.md) · [RU](projects/cursor-tts.ru.md) |
 | **SubRipper** | Subtitle extraction, Tide UI with video wallpaper, music library and mini-player | Python, PySide6, yt-dlp | [EN](projects/subripper.md) · [RU](projects/subripper.ru.md) |
 
@@ -29,6 +29,18 @@ I have been learning programming for about two years. I set product direction, r
 [![Background news collection and result](demos/portfolio-news-collection.gif)](demos/Portfolio_News_Demo.mp4)
 
 Full video: [Portfolio_News_Demo.mp4](demos/Portfolio_News_Demo.mp4)
+
+### Agent Bridge
+
+[![Agent Bridge preview](demos/agent-bridge-preview.gif)](demos/agent-bridge-demo.mp4)
+
+Full video: [agent-bridge-demo.mp4](demos/agent-bridge-demo.mp4) (~30 s)
+
+### SubRipper
+
+[![SubRipper preview](demos/subripper-preview.gif)](demos/subripper-demo.mp4)
+
+Full video: [subripper-demo.mp4](demos/subripper-demo.mp4) (~54 s)
 
 ### Cursor TTS
 

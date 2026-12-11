@@ -4,7 +4,7 @@
 
 **Repository:** [`ChatGPT_Cursor_Bridge`](https://github.com/Random2079/ChatGPT_Cursor_Bridge) · Private — access required  
 **Stack:** Python, React desktop UI, Chrome extension, native messaging, coding-agent CLIs  
-**Status:** Personal tool under active development. Core routing and lifecycle handling exist; some background-delivery and routing edge cases are still being refined.
+**Status:** Personal tool under active development. Core routing, parallel execution and return delivery work in daily use; some edge cases around background delivery and chat rebinding are still being refined.
 
 ## Problem
 
@@ -12,7 +12,7 @@ Copying prompts and results between a browser chat and local coding agents break
 
 ## Solution
 
-A local **multi-executor bridge**: capture a task from the browser extension (or Bridge UI), route it to a registered executor, track queue state, apply stop/ack rules and deliver the result back to the pinned chat. Uncertain outcomes are not blindly retried.
+A local **multi-executor bridge**: capture a task from the browser extension (or Bridge UI), route it to a registered executor, run **parallel lanes** with per-agent queues, show **live task activity** in the compact panel, and **automatically return** the result to the pinned chat when return delivery is armed. Uncertain outcomes are not blindly retried.
 
 ## Architecture
 
@@ -37,16 +37,19 @@ flowchart LR
 | --- | --- |
 | Capture | Extension or UI records a command into the bridge |
 | Route | Alias / target selects an executor lane |
-| Queue | Duplicate protection and per-agent busy/queue rules apply |
-| Running | Executor session runs (CLI/ACP, Codex, IDE, or worker) |
-| Deliver | Result returns through the bridge; delivery is acknowledged |
+| Queue | Per-agent FIFO while busy; configurable parallel limit across lanes |
+| Running | Executor session runs; UI shows live activity for busy agents |
+| Deliver | Result returns through the bridge when auto-return is armed; delivery is acknowledged |
 | Cancel / stop | Explicit stop ends in-progress work for the selected lane |
 | Uncertain result | Unclear failures are not auto-replayed |
 
 ## Main capabilities
 
 - Separation of capture, multi-agent routing, execution and return delivery  
-- Registered executors with independent lanes (busy / queue / stop)  
+- **Parallel executors** with independent lanes (busy / queue / stop) and a configurable parallel limit  
+- Per-agent **task queues** so new work can wait without blocking other lanes  
+- **Live activity** in the Home / Tasks UI (project, latest real action, elapsed time) from the existing activity stream  
+- **Automatic return** of completed results to the pinned ChatGPT chat (armed separately from automatic send)  
 - CursorCLI via ACP, Codex CLI, Cursor IDE (CDP) and optional local workers  
 - Duplicate protection, stop controls and delivery acknowledgements  
 - Compact TransferMini-style UI for day-to-day dispatch without relying on global hotkeys for the extension delivery path  
@@ -63,8 +66,10 @@ flowchart LR
 
 ## Demonstration
 
-- Video for this showcase: **not published yet** (does not block the written case)  
-- Index: [demos/](../demos/README.md)
+[![Agent Bridge preview](../demos/agent-bridge-preview.gif)](../demos/agent-bridge-demo.mp4)
+
+Full video: [agent-bridge-demo.mp4](../demos/agent-bridge-demo.mp4) (~30 s)  
+Index: [demos/](../demos/README.md)
 
 ## Notes
 
