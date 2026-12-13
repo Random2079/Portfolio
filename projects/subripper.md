@@ -56,9 +56,18 @@ flowchart LR
 
 ## Demonstration
 
-[![SubRipper preview](../demos/subripper-preview.gif)](../demos/subripper-demo.mp4)
+[![SubRipper preview](../demos/subripper-preview.gif)](../demos/subripper-demo-clean.mp4)
 
-Full video: [subripper-demo.mp4](../demos/subripper-demo.mp4) (~54 s)  
+Primary walkthrough: [subripper-demo-clean.mp4](../demos/subripper-demo-clean.mp4) (~11 s) — library playback and subtitle extract UI; Sign In / failed-player segment removed.  
+Original full recording kept: [subripper-demo.mp4](../demos/subripper-demo.mp4) (~54 s).
+
+**Auto density / wallpaper transparency** (separate clip):
+
+[![SubRipper auto density](../demos/subripper-auto-density.gif)](../demos/subripper-auto-density.mp4)
+
+Companion MP4: [subripper-auto-density.mp4](../demos/subripper-auto-density.mp4) (~7 s)
+
+**Mini-player:** described in capabilities above; no privacy-safe source recording found for a dedicated GIF — not simulated.  
 Index: [demos/](../demos/README.md)
 
 ## Notes

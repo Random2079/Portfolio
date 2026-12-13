@@ -17,3 +17,10 @@ node_modules/
 
 # Keep local Cursor configuration out of Git.
 /.cursor/
+
+# Local audit / encode scratch (not for publish).
+_audit_frames/
+work/
+
+# Local README preview (not for publish).
+_preview/

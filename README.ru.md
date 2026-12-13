@@ -38,9 +38,13 @@
 
 ### SubRipper
 
-[![Превью SubRipper](demos/subripper-preview.gif)](demos/subripper-demo.mp4)
+[![Превью SubRipper](demos/subripper-preview.gif)](demos/subripper-demo-clean.mp4)
 
-Полное видео: [subripper-demo.mp4](demos/subripper-demo.mp4) (~54 с)
+[![Авто-плотность SubRipper](demos/subripper-auto-density.gif)](demos/subripper-auto-density.mp4)
+
+Основной обзор (без Sign In / незагрузившегося плеера): [subripper-demo-clean.mp4](demos/subripper-demo-clean.mp4) (~11 с)  
+Оригинальная полная запись сохранена: [subripper-demo.mp4](demos/subripper-demo.mp4) (~54 с)  
+Сопутствующий клип авто-плотности: [subripper-auto-density.mp4](demos/subripper-auto-density.mp4) (~7 с)
 
 ### Cursor TTS
 

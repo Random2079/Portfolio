@@ -56,9 +56,18 @@ flowchart LR
 
 ## Демонстрация
 
-[![Превью SubRipper](../demos/subripper-preview.gif)](../demos/subripper-demo.mp4)
+[![Превью SubRipper](../demos/subripper-preview.gif)](../demos/subripper-demo-clean.mp4)
 
-Полное видео: [subripper-demo.mp4](../demos/subripper-demo.mp4) (~54 с)  
+Основной обзор: [subripper-demo-clean.mp4](../demos/subripper-demo-clean.mp4) (~11 с) — библиотека и UI извлечения субтитров; сегмент Sign In / незагрузившегося плеера убран.  
+Оригинальная полная запись сохранена: [subripper-demo.mp4](../demos/subripper-demo.mp4) (~54 с).
+
+**Авто-плотность / прозрачность видеофона** (отдельный клип):
+
+[![Авто-плотность SubRipper](../demos/subripper-auto-density.gif)](../demos/subripper-auto-density.mp4)
+
+Сопутствующий MP4: [subripper-auto-density.mp4](../demos/subripper-auto-density.mp4) (~7 с)
+
+**Мини-плеер:** описан в возможностях выше; приватной чистой записи для отдельного GIF не найдено — функциональность не имитировалась.  
 Индекс: [demos/](../demos/README.md)
 
 ## Замечания

@@ -38,9 +38,13 @@ Full video: [agent-bridge-demo.mp4](demos/agent-bridge-demo.mp4) (~30 s)
 
 ### SubRipper
 
-[![SubRipper preview](demos/subripper-preview.gif)](demos/subripper-demo.mp4)
+[![SubRipper preview](demos/subripper-preview.gif)](demos/subripper-demo-clean.mp4)
 
-Full video: [subripper-demo.mp4](demos/subripper-demo.mp4) (~54 s)
+[![SubRipper auto density](demos/subripper-auto-density.gif)](demos/subripper-auto-density.mp4)
+
+Primary walkthrough (no Sign In / failed-player segment): [subripper-demo-clean.mp4](demos/subripper-demo-clean.mp4) (~11 s)  
+Original full recording kept: [subripper-demo.mp4](demos/subripper-demo.mp4) (~54 s)  
+Auto density companion: [subripper-auto-density.mp4](demos/subripper-auto-density.mp4) (~7 s)
 
 ### Cursor TTS
 
